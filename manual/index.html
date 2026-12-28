@@ -1,0 +1,208 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>製品説明書 | Solar Charge EV</title><style>
+:root{color-scheme:light dark}
+body{margin:0;padding:2rem 1.25rem;font-family:-apple-system,BlinkMacSystemFont,
+"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;
+max-width:44rem;margin-inline:auto;color:#1c1c1e;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e8e8ea;background:#111}}
+h1{font-size:1.6rem;line-height:1.4;margin:0 0 .25rem}
+h2{font-size:1.1rem;margin:2.2rem 0 .6rem;padding-top:.4rem;
+border-top:1px solid rgba(128,128,128,.28)}
+h3{font-size:1rem;margin:1.4rem 0 .4rem}
+.upd{color:#8a8a8e;font-size:.85rem;margin:0 0 1.5rem}
+ul{padding-left:1.3rem}
+li{margin:.3rem 0}
+strong{font-weight:650}
+a{color:#0a7ea4}
+@media(prefers-color-scheme:dark){a{color:#4fb3d9}}
+footer{margin-top:3rem;padding-top:1rem;font-size:.85rem;color:#8a8a8e;
+border-top:1px solid rgba(128,128,128,.28)}
+.links a{display:inline-block;margin:.15rem .5rem .15rem 0;white-space:nowrap}
+ol{padding-left:1.4rem}
+ol>li{margin:.55rem 0}
+.sub{color:#8a8a8e;font-size:.9rem}
+.note,.warn{margin:1.2rem 0;padding:.9rem 1.1rem;border-radius:.6rem;
+border-left:4px solid;font-size:.95rem}
+.note{border-color:#0a7ea4;background:rgba(10,126,164,.09)}
+.warn{border-color:#c9770a;background:rgba(201,119,10,.11)}
+@media(prefers-color-scheme:dark){
+.note{border-color:#4fb3d9;background:rgba(79,179,217,.12)}
+.warn{border-color:#e0a24a;background:rgba(224,162,74,.13)}}
+</style><link rel="icon" type="image/png" href="../images/icon.png"></head><body>
+<h1>Solar Charge EV 製品説明書</h1>
+<p class="upd">屋内用 ソーラー余剰充電コントローラー</p>
+
+<div class="note">
+本製品には紙の説明書を同梱していません。このページが取扱説明書です。<br>
+<strong>はじめてお使いになる方は、先に
+<a href="../guide/">セットアップガイド</a></strong>をご覧ください。
+Bルートの申込に数日〜2週間かかります。
+</div>
+
+<div class="warn">
+<strong>オンラインサービスについて (2026年12月28日)</strong><br>
+本製品のオンラインサービスは廃止する方針で、同日の時点で応答していないことを確認しています。
+<strong>本体のソフトウェア更新は、現在ご利用いただけません。</strong>
+アプリの表示と操作は、ご自宅のネットワーク内で本体と直接通信して行います。
+</div>
+
+<h2>1. 同梱物とご用意いただくもの</h2>
+<p><strong>同梱物は本体1台のみ</strong>です。次のものはお客様にてご用意ください。</p>
+<ul>
+<li>USB-C ケーブルと AC アダプタ (<strong>5V / 1A 以上</strong>)</li>
+<li>ご自宅の <strong>2.4GHz帯</strong> Wi-Fi</li>
+<li>iPhone (専用アプリ・無料)</li>
+<li>Bルートの認証ID とパスワード (電力会社に無料で申込)</li>
+<li>Tesla車と普通充電の環境、および <strong>Teslaのキーカード</strong></li>
+</ul>
+
+<h2>2. 各部の名称</h2>
+<ul>
+<li><strong>天面のボタン</strong> — 本体そのものがボタンです。押すとアプリとのペアリングを
+受け付ける状態になります (60秒間)</li>
+<li><strong>LED インジケーター</strong> — 天面のボタンの中央が光ります</li>
+<li><strong>USB-C 端子</strong> — 側面。給電専用です</li>
+<li><strong>スリット</strong> — 放熱用です。ふさがないでください</li>
+</ul>
+
+<h3>LED の見かた</h3>
+<ul>
+<li><strong>オレンジ色にゆっくり点滅</strong> — Wi-Fi が未設定です。初期設定の準備ができています</li>
+<li><strong>青色に点滅</strong> — ペアリングの受付中です (ボタンを押してから60秒間)</li>
+<li><strong>緑色に点灯</strong> — Wi-Fi 接続、またはペアリングに成功しました (数秒で消灯します)</li>
+<li><strong>消灯</strong> — 正常に動作しています</li>
+</ul>
+<p class="sub">※通常の運転中は消灯します。点いていないことは異常ではありません。
+動作状況はアプリでご確認ください。</p>
+
+<h2>3. 安全上のご注意</h2>
+<div class="warn">
+<ul>
+<li><strong>屋内でお使いください。</strong>防水・防滴ではありません</li>
+<li>浴室・屋外・直射日光の当たる場所・車内など、高温多湿になる場所に置かないでください</li>
+<li>放熱スリットをふさがないでください。布や紙の下、密閉した箱の中に入れないでください</li>
+<li><strong>分電盤の内部や金属の箱の中には入れないでください。</strong>
+電波が届かず動作しないほか、放熱もできません</li>
+<li>ケースは 3D プリント樹脂製です。落下・強い衝撃・重いものの下敷きを避けてください</li>
+<li>異臭・発熱・変形に気づいたら、すぐに USB ケーブルを抜いてご連絡ください</li>
+<li>本製品は医療機器・生命維持装置ではありません。人命に関わる用途には使用しないでください</li>
+</ul>
+</div>
+
+<h2>4. 日常の使い方</h2>
+<p>セットアップが済めば、あとは電源を入れておくだけです。</p>
+<ul>
+<li>太陽光の<strong>余剰 (売電) が 1kW 以上</strong>になると充電を自動で開始します</li>
+<li>余剰に合わせて<strong>充電電流を 1A 刻みで調整</strong>します (5A 〜 上限)</li>
+<li>余剰が <strong>1kW を下回る</strong>と充電を自動で停止します</li>
+</ul>
+<p>アプリのホーム画面で、ソーラー充電の ON / OFF、手動での充電開始・停止、
+上限電流の変更ができます。充電量と節約額は日/週/月/年で記録されます。</p>
+<p class="sub">※ソーラー充電の上限は、お使いの普通充電器と車両のモデルによって決まります。</p>
+
+<h2>5. 電源を抜くとき・置き場所を変えるとき</h2>
+<div class="warn">
+<strong>いきなりコンセントを抜かないでください。</strong><br>
+動作中に電源が切れると、スマートメーターとの接続が一時的にやり直せなくなることがあります。
+</div>
+<ol>
+<li>アプリのホーム画面で、メーターのスイッチを<strong>オフ</strong>にする</li>
+<li>「<strong>電源を抜いて大丈夫です</strong>」と表示されるまで待つ</li>
+<li>電源を抜く</li>
+</ol>
+<p>挿し直したら、同じスイッチを<strong>オンに戻す</strong>と計測を再開します。
+置き場所を探すときは、アプリの<strong>設定 → 設置場所チェック</strong>で電波の状態を見られます。</p>
+
+<h2>6. ソフトウェアの更新</h2>
+<p>本体のソフトウェア更新は、オンラインサービスの廃止方針にともない、<strong>現在ご利用いただけません。</strong>
+アプリには「更新を確認できません」と表示されることがあります。
+今後の提供方法が決まりましたら、<a href="../support/">サポートページ</a>でお知らせします。</p>
+
+<h2>7. 保存される情報について (重要)</h2>
+<div class="warn">
+<p><strong>本体の内部メモリには、次の情報が保存されています。</strong></p>
+<ul>
+<li>Bルートの認証ID とパスワード</li>
+<li>ご自宅の Wi-Fi のパスワード</li>
+<li>お車と通信するための鍵</li>
+<li>本体をお客様のものとして識別するための認証情報</li>
+</ul>
+<p>これらは<strong>本体を分解して基板に直接触れられる人には読み出される可能性があります</strong>。
+一般的な小型 IoT 機器と同様の作りで、分解に対する保護は行っていません。</p>
+<p>そのため、<strong>本体はご自宅の屋内に設置し、第三者が自由に持ち出せる場所
+(玄関の外、共用部、車内など) には置かないでください。</strong>
+また、本体を手放すときは必ず次章の初期化を行ってください。</p>
+</div>
+<p>天面のボタンを押してから60秒間は、同じネットワークにいる機器が、本体を操作するための認証情報を
+受け取れます(ペアリングのため)。心当たりのないときに押されないようにしてください。
+また、本体に残る直近の電力・充電の記録は、同じネットワークの機器から認証なしで読み取れます。
+くわしくは<a href="../privacy/">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>8. 譲渡・売却・廃棄するとき</h2>
+<p>本体を手放す前に、<strong>必ず初期化してください。</strong></p>
+<ol>
+<li>アプリの <strong>設定 → デバイス設定 → 対象のデバイス → 「初期化する」</strong></li>
+<li>本体が再起動し、LED が<strong>オレンジ色のゆっくり点滅</strong>に戻れば完了です</li>
+</ol>
+<p>初期化すると、Bルート設定・車両情報・Wi-Fi 設定がすべて消去され、
+本体の認証情報も新しいものに切り替わります。
+<strong>以前の登録は無効になり、前の持ち主から操作されることはありません。</strong></p>
+<p>廃棄する場合は、お住まいの自治体の区分に従って処分してください
+(小型家電・電子機器として回収される場合が多くあります)。</p>
+
+<h2>9. 故障かなと思ったら</h2>
+
+<h3>LED がオレンジ色の点滅のままになった</h3>
+<p>Wi-Fi の設定が消えています。ルーターを買い替えた場合や、初期化した場合に起こります。
+アプリの <strong>設定 → デバイス設定 → 「新しいデバイスをセットアップ」</strong>から
+Wi-Fi を設定し直してください。</p>
+
+<h3>アプリに本体が表示されない</h3>
+<p>iPhone と本体が<strong>同じ Wi-Fi</strong> にあるかご確認ください。
+iPhone の「インターネット共有 (テザリング)」がオンになっていると、
+別のネットワークとして扱われ、本体が見つかりません。</p>
+
+<h3>電力の値が出ない・メーターに繋がらない</h3>
+<p>スマートメーターとの接続は電波状況によって数十秒から数分かかります。
+それでも繋がらない場合は、本体をメーターに近い場所へ移してお試しください
+(移動の前に第5章の手順で電源を抜いてください)。</p>
+<p><strong>Nature Remo E など、Bルートで電力情報を取得する他の機器</strong>を
+お使いの場合は併用できません。そちらの接続を解除してからお試しください。</p>
+
+<h3>充電が始まらない</h3>
+<p>充電ケーブルが確実に接続されているか、車両側で充電が許可されているか、
+太陽光の余剰が 1kW 以上あるか、アプリでソーラー充電がオンになっているかをご確認ください。</p>
+
+<h2>10. 仕様</h2>
+<ul>
+<li>外形寸法: 約 70 × 40 × 25 mm (突起部を除く)</li>
+<li>ケース: 3D プリント樹脂製</li>
+<li>電源: USB-C 5V (1A 以上の AC アダプタをご用意ください)</li>
+<li>無線: Wi-Fi 2.4GHz / Bluetooth LE / Wi-SUN (920MHz帯・Bルート)</li>
+<li>Wi-SUN モジュール: BP35C1-J11-T01</li>
+<li>対応: iPhone (iOS 18 以降) / Tesla 車両 / スマートメーター (Bルート契約済み)</li>
+<li>使用環境: 屋内</li>
+</ul>
+<p class="sub">※本体1台につきお車1台です。2台目のお車には本体をもう1台ご用意ください。</p>
+
+<h2>11. ご了承いただきたいこと</h2>
+<ul>
+<li>本製品は充電の開始・停止・電流の指示を行うものです。車両や住宅設備の故障・損害に
+ついての責任は負いかねます</li>
+<li>Tesla 側の仕様変更により、機能の一部または全部が使えなくなる可能性があります</li>
+<li>動作検証は Model Y 前期型で行っています。他のモデルや Tesla 純正以外の充電器での
+動作は保証できません</li>
+<li>オンラインサービスは廃止する方針です。専用アプリも、将来、機能の変更または提供を終了する場合が
+あります。詳しくは<a href="../support/">サポートページ</a>をご覧ください</li>
+</ul>
+
+<h2>12. サポート</h2>
+<p>ご質問・不具合のご報告は、以下までご連絡ください。開発者本人が対応します。</p>
+<p>メール: <a href="mailto:solarchargeev@gmail.com">solarchargeev@gmail.com</a></p>
+<p>お問い合わせの際は、アプリの<strong>設定</strong>に表示されるデバイス ID を
+お知らせいただくと、状況を確認しやすくなります。</p>
+<p class="links">
+<a href="../guide/">セットアップガイド</a>
+<a href="../support/">よくあるご質問</a>
+<a href="../privacy/">プライバシーポリシー</a>
+</p>
+<footer>Solar Charge EV — Daisuke Takahashi</footer></body></html>

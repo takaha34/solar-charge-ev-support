@@ -1,0 +1,186 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>セットアップガイド | Solar Charge EV</title><style>
+:root{color-scheme:light dark}
+body{margin:0;padding:2rem 1.25rem;font-family:-apple-system,BlinkMacSystemFont,
+"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;
+max-width:44rem;margin-inline:auto;color:#1c1c1e;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e8e8ea;background:#111}}
+h1{font-size:1.6rem;line-height:1.4;margin:0 0 .25rem}
+h2{font-size:1.1rem;margin:2.2rem 0 .6rem;padding-top:.4rem;
+border-top:1px solid rgba(128,128,128,.28)}
+h3{font-size:1rem;margin:1.4rem 0 .4rem}
+.upd{color:#8a8a8e;font-size:.85rem;margin:0 0 1.5rem}
+ul{padding-left:1.3rem}
+li{margin:.3rem 0}
+strong{font-weight:650}
+a{color:#0a7ea4}
+@media(prefers-color-scheme:dark){a{color:#4fb3d9}}
+footer{margin-top:3rem;padding-top:1rem;font-size:.85rem;color:#8a8a8e;
+border-top:1px solid rgba(128,128,128,.28)}
+.links a{display:inline-block;margin:.15rem .5rem .15rem 0;white-space:nowrap}
+ol{padding-left:1.4rem}
+ol>li{margin:.55rem 0}
+.sub{color:#8a8a8e;font-size:.9rem}
+.note,.warn{margin:1.2rem 0;padding:.9rem 1.1rem;border-radius:.6rem;
+border-left:4px solid;font-size:.95rem}
+.note{border-color:#0a7ea4;background:rgba(10,126,164,.09)}
+.warn{border-color:#c9770a;background:rgba(201,119,10,.11)}
+@media(prefers-color-scheme:dark){
+.note{border-color:#4fb3d9;background:rgba(79,179,217,.12)}
+.warn{border-color:#e0a24a;background:rgba(224,162,74,.13)}}
+</style><link rel="icon" type="image/png" href="../images/icon.png"></head><body>
+<h1>セットアップガイド</h1>
+<p class="upd">Solar Charge EV — はじめてお使いになる方へ</p>
+
+<div class="note">
+<strong>いちばん最初にお読みください。</strong><br>
+本製品は、スマートメーターから電力情報を受け取るために
+<strong>電力会社の「Bルートサービス」の申込が必要</strong>です。
+申込は無料ですが、<strong>IDが届くまで数日〜2週間かかります。</strong>
+本体が届いてすぐには使えませんので、<strong>お早めにお申し込みください。</strong>
+</div>
+
+<div class="warn">
+<strong>オンラインサービスについて (2026年12月28日)</strong><br>
+本製品のオンラインサービスは廃止する方針で、同日の時点で応答していないことを確認しています。
+<strong>本体のソフトウェア更新は、現在ご利用いただけません。</strong>
+アプリの表示と操作は、ご自宅のネットワーク内で本体と直接通信して行います。
+</div>
+
+<h2>1. Bルートを申し込む</h2>
+
+<h3>Step 1. ご家庭のスマートメーターを確認します</h3>
+<p>本製品は、ご家庭の<strong>スマートメーター</strong>に接続します。</p>
+<p><strong>円盤が回るタイプの電力メーター</strong>は従来型のため、そのままではご利用いただけません。
+お住まいの地域の電力会社にお問い合わせのうえ、スマートメーターへの交換をご依頼ください
+(<strong>交換は無料</strong>です)。</p>
+<p class="sub">※マンションなどで「一括受電」を導入している建物では、Bルートサービスを
+ご利用いただけない場合があります。事前にご確認ください。</p>
+
+<h3>Step 2. お住まいの地域の電力会社に申し込みます</h3>
+<div class="warn">
+<strong>申込先は「お住まいの地域」の電力会社です。</strong><br>
+新電力会社とご契約中の場合でも、申込先は<strong>地域の電力会社</strong>になります。
+例えば東京都にお住まいなら東京電力、大阪府にお住まいなら関西電力です。
+ご契約中の電力会社ではありませんのでご注意ください。
+</div>
+<p><strong>申込・利用ともに無料</strong>です。</p>
+
+<p>申込フォームで次の点にご注意ください。</p>
+<ul>
+<li><strong>通信規格</strong>は「<strong>920MHz帯特定小電力無線方式</strong>」をお選びください
+(PLC方式には対応していません)</li>
+<li><strong>型式</strong>の記入を求められた場合は「<strong>BP35C1-J11-T01</strong>」
+(本体に内蔵している通信モジュールの型式) をご記入ください</li>
+</ul>
+
+<p>お住まいの地域の申込ページ:</p>
+<p class="links">
+<a href="https://www.hepco.co.jp/network/electric_life/service/electronic_meter/b_route_service_low.html">北海道電力</a>
+<a href="https://nw.tohoku-epco.co.jp/consignment/request/other/">東北電力</a>
+<a href="https://www.tepco.co.jp/pg/consignment/liberalization/smartmeter-broute.html">東京電力</a>
+<a href="https://www.chuden.co.jp/home/smartmeter/intro/use/index.html">中部電力</a>
+<a href="https://www.rikuden.co.jp/nw_kojin/b_routeservice.html">北陸電力</a>
+<a href="https://www.kepco.co.jp/corporate/smartmeter/routeb/routeb_how.html">関西電力</a>
+<a href="https://www.energia.co.jp/nw/safety/smartmeter/route-b.html">中国電力</a>
+<a href="https://www.yonden.co.jp/nw/b_root/index.html">四国電力</a>
+<a href="https://www.kyuden.co.jp/td_service_meter_b-root_index.html">九州電力</a>
+<a href="https://www.okiden.co.jp/business-support/service/smartmeter/b-route/index.html">沖縄電力</a>
+</p>
+
+<h3>Step 3. 認証IDとパスワードを受け取ります</h3>
+<p>電力会社から次の2つが通知されます。セットアップで入力します。</p>
+<ul>
+<li><strong>認証ID</strong> (32桁)</li>
+<li><strong>パスワード</strong> (12桁)</li>
+</ul>
+<p>通知の方法は電力会社によって異なり、<strong>書面での郵送、メール、またはその組み合わせ</strong>があります。</p>
+<p>※IDが届く前にセットアップを始めても構いません。
+<strong>途中まで進めて、IDが届いてから再開できます</strong>(進み具合は保存されます)。</p>
+
+<h2>2. ご用意いただくもの</h2>
+<ul>
+<li>ご自宅の <strong>2.4GHz帯</strong> の Wi-Fi (5GHz のみの環境では接続できません)</li>
+<li>Tesla車と普通充電の環境 (ウォールコネクター または モバイルコネクター)</li>
+<li><strong>Teslaのキーカード</strong> — 車両との連携時に使います</li>
+<li>iPhone と、本体給電用の USB-C ケーブル・ACアダプタ</li>
+</ul>
+
+<h2>3. 本体を置く場所を決める</h2>
+<p>本体はスマートメーターと無線 (Wi-SUN) で通信します。メーターから遠すぎたり、
+あいだに厚い壁があると接続できないことがあります。</p>
+<ul>
+<li>ご自宅の Wi-Fi が届く場所であること</li>
+<li>スマートメーターから近いほど安定します</li>
+<li>金属の箱や分電盤の内部には入れないでください</li>
+</ul>
+<p>アプリの <strong>設定 → 設置場所チェック</strong> で、電波の状態を見ながら場所を選べます。</p>
+
+<h2>4. セットアップの流れ</h2>
+<p>アプリが順番に案内します。<strong>10分ほど</strong>で完了します。
+途中でやめても、次に開いたときに続きから再開できます。</p>
+<ol>
+<li>本体を電源につなぐ<br>
+    <span class="sub">ランプが<strong>オレンジ色にゆっくり点滅</strong>したら準備完了です</span></li>
+<li>本体にご自宅の Wi-Fi を設定する<br>
+    <span class="sub">iPhone の Bluetooth 経由で送信します</span></li>
+<li>アプリが本体を見つけて接続する</li>
+<li>スマートメーターに接続する<br>
+    <span class="sub">Bルートの認証IDとパスワードを入力します。
+    接続完了まで数十秒〜数分かかります</span></li>
+<li>Tesla に接続する<br>
+    <span class="sub">車両情報の登録と、キーカードでの認証を行います</span></li>
+<li>充電の初期設定</li>
+<li>完了</li>
+</ol>
+
+<h2>5. つまずきやすいところ</h2>
+
+<h3>iPhone のテザリングは切ってください</h3>
+<p>セットアップ中は iPhone の「インターネット共有」を<strong>オフ</strong>にし、
+本体と<strong>同じご自宅の Wi-Fi</strong> に接続してください。
+Tesla に乗ると自動でテザリングが入る設定の場合、設定が進められないことがあります。</p>
+
+<h3>Wi-Fi は 2.4GHz 帯を選んでください</h3>
+<p>本体は 5GHz 帯に対応していません。ルーターが 2.4GHz と 5GHz を同じ名前で
+まとめている場合は、2.4GHz 専用の名前を有効にしてください。</p>
+
+<h3>メーターへの接続に時間がかかります</h3>
+<p>スマートメーターとの接続は、電波状況によって数十秒から数分かかります。
+画面が進まなくても、しばらくお待ちください。</p>
+
+<h3>初期設定はご自宅の Wi-Fi 内でのみ行えます</h3>
+<p>安全のため、初期設定・メーターの接続設定・車両キーの登録は、
+<strong>ご自宅で、本体と同じ Wi-Fi に接続して</strong>行ってください。</p>
+
+<h2>6. 本体の電源を抜くとき</h2>
+<div class="warn">
+<strong>いきなりコンセントを抜かないでください。</strong><br>
+動作中に電源が切れると、スマートメーターとの接続が一時的にやり直せなくなることがあります。
+</div>
+<p>電源を抜く前に、次の手順を行ってください。</p>
+<ol>
+<li>アプリのホーム画面で、メーターのスイッチを<strong>オフ</strong>にする</li>
+<li>「<strong>電源を抜いて大丈夫です</strong>」と表示されるまで待つ</li>
+<li>電源を抜く</li>
+</ol>
+<p>挿し直したら、同じスイッチを<strong>オンに戻す</strong>と計測を再開します。</p>
+<p class="sub">※停電などで不意に電源が落ちた場合も、しばらくすると自動的に復旧します。
+復旧しないときは、上の手順でいったんオフ→オンをお試しください。</p>
+
+<h2>7. できること</h2>
+<p>ご自宅の Wi-Fi 内で、次の機能をお使いいただけます。</p>
+<ul>
+<li>発電の余剰分を検知して、その分だけ自動で充電</li>
+<li>現在の電力と充電状況の表示</li>
+<li>手動での充電の開始・停止・電流の調整</li>
+<li>その日の充電量と、節約できた電気代の記録</li>
+</ul>
+<p class="sub">※本アプリはご自宅のネットワーク内でのご利用を前提としています。ご自身で用意した VPN を使う場合は、<a href="../support/">サポートページ</a>をご覧ください。</p>
+
+<h2>8. 困ったときは</h2>
+<p><a href="../manual/">製品説明書</a> (各部の名称・LED の見かた・安全上のご注意・仕様・初期化)</p>
+<p><a href="../support/">よくあるご質問とお問い合わせ</a></p>
+<p>メール: <a href="mailto:solarchargeev@gmail.com">solarchargeev@gmail.com</a></p>
+<p class="sub">お問い合わせの際は、アプリの<strong>設定</strong>に表示されるデバイスIDを
+お知らせいただくと、状況を確認しやすくなります。</p>
+<footer>Solar Charge EV — Daisuke Takahashi</footer></body></html>
